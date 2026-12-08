@@ -21,7 +21,7 @@ export async function sendOtpEmail(email: string, otp: string, type: string) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: process.env.EMAIL_FROM || 'OHSU Sim Lab <noreply@ohsusim.com>',
+      from: process.env.EMAIL_FROM || 'OHSU Sim Lab <noreply@contact.ohsusim.com>',
       to: email,
       subject,
       text: `Your code is ${otp}\n\nIt expires in 10 minutes. If you didn't request this, you can ignore this email.`,
